@@ -27,13 +27,11 @@ Features
 --------
 - Pin any files to the Windows 11 Start menu **Recommended** section, in your order
 - Hides other recent files from Start, so Recommended only shows what you pinned
-- Event-driven: reacts the moment the Recent folder changes, with no polling, timers or scheduled tasks
 - Lightweight background agent with no window and no tray icon, and no CPU use while idle
 - Settings app with Fluent Design and Mica, following your light/dark mode and Windows accent colour
-- Add files with a file picker or by dragging and dropping, and reorder them with one click
-- Optional start with Windows
+- Add files with file picker or by dragging and dropping
+- Optional start with Windows automatically
 - No administrator rights or installer needed, and no internet connection or telemetry
-- Builds from source with the compiler that's part of Windows. Nothing else to install
 
 There may be some bugs and issues, especially on Windows builds other than Windows 11.
 If reporting an issue, please use the report templates, including your Windows version and build number, and the contents of the log file (see **Files** below).
@@ -109,9 +107,7 @@ Uninstall
 
 Known Issues
 ------------
-- Designed for Windows 11. It runs on Windows 10, but Windows 10's Start menu has no Recommended section, and the settings window shows a plain background instead of Mica.
-- Mica needs Windows 11 22H2 or later for the full effect.
-- If another app or script also manages the Recent folder, the two will fight over it. PinStart detects this, pauses for a minute and notes it in the log.
+- Designed for Windows 11. It runs on Windows 10, but Windows 10's Start menu has no Recommended section, so it's kinda pointless. Don't do it.
 - Pinned files on a network or removable drive are skipped while that drive is unavailable, and added back automatically when it returns.
 - Report issues via the GitHub repository.
 
