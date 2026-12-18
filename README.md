@@ -42,11 +42,6 @@ Thanks!
 1.0.0 Release Notes
 --------
 - Initial release
-- Added: background agent that keeps pinned files at the top of Start's Recommended section
-- Added: settings app with Fluent Design, Mica, light/dark mode and accent colour support
-- Added: drag and drop, reordering, and "Show in File Explorer" for each pin
-- Added: start with Windows, and a one-click rebuild of the Recent folder
-- Added: handling for files on drives that aren't connected yet, which are added automatically once the drive comes back
 
 Credits
 --------
