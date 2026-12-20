@@ -1,6 +1,5 @@
 # PinStart
-> [!NOTE]
-> **Also check out [FluentFox](https://github.com/Deathbyteacup/fluentfox)** and **[FluentBird](https://github.com/Deathbyteacup/fluentbird)**: Fluent Design and Mica for Firefox and Thunderbird.
+
 <p align="center">
   <picture>
     <source srcset="https://www.dannyking.co.uk/github/pinstart-logo-dark-2.png" media="(prefers-color-scheme: dark)">
