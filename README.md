@@ -3,9 +3,9 @@
 > **Also check out [FluentFox](https://github.com/Deathbyteacup/fluentfox)** and **[FluentBird](https://github.com/Deathbyteacup/fluentbird)**: Fluent Design and Mica for Firefox and Thunderbird.
 <p align="center">
   <picture>
-    <source srcset="https://www.dannyking.co.uk/github/pinstart-logo dark.png?cb=1" media="(prefers-color-scheme: dark)">
-    <source srcset="https://www.dannyking.co.uk/github/pinstart-logo.png?cb=1" media="(prefers-color-scheme: light)">
-    <img src="https://www.dannyking.co.uk/github/pinstart-logo.png" alt="PinStart Logo" style="width:50%;">
+    <source srcset="https://www.dannyking.co.uk/github/pinstart-logo-dark-2.png" media="(prefers-color-scheme: dark)">
+    <source srcset="https://www.dannyking.co.uk/github/pinstart-logo-light-2.png" media="(prefers-color-scheme: light)">
+    <img src="https://www.dannyking.co.uk/github/pinstart-logo-light-2.png" alt="PinStart Logo" style="width:50%;">
   </picture>
 </p>
 
